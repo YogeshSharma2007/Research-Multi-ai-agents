@@ -1,0 +1,7 @@
+Company memo (sample data, made up):
+- Our startup is considering moving from 5-day office work to 3 days remote.
+- A survey of 40 employees found 28 prefer remote work.
+- Office rent costs 12 lakh rupees per month and the lease ends in 6 months.
+- Two managers say junior staff learn slower when working remotely.
+- The survey was sent only to people who attended the monthly meeting.
+- No data was collected on project deadlines or customer satisfaction.
